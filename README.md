@@ -80,6 +80,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0026-remove-duplicates-from-sorted-array](https://github.com/priyanshyyy/neetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/priyanshyyy/neetcode-submissions/tree/master/0027-remove-element) |
 | [0036-valid-sudoku](https://github.com/priyanshyyy/neetcode-submissions/tree/master/0036-valid-sudoku) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/priyanshyyy/neetcode-submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 ## Hash Table
 |  |
 | ------- |
@@ -94,6 +95,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0011-container-with-most-water](https://github.com/priyanshyyy/neetcode-submissions/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/priyanshyyy/neetcode-submissions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/priyanshyyy/neetcode-submissions/tree/master/0027-remove-element) |
+| [0080-remove-duplicates-from-sorted-array-ii](https://github.com/priyanshyyy/neetcode-submissions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/priyanshyyy/neetcode-submissions/tree/master/0125-valid-palindrome) |
 ## String
 |  |
